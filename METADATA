@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://pypi.python.org/project/pyasn1"
   }
-  url {
-    type: GIT
-    value: "https://github.com/etingof/pyasn1"
+  identifier {
+    type: "Git"
+    value: "https://github.com/etingof/pyasn1.git"
+    version: "771aa24c2b52e0ec410f9a94c3a114a6078a3641"
+    closest_version: "v0.4.7"
   }
-  version: "v0.4.7"
   license_type: NOTICE
   last_upgrade_date {
     year: 2019
